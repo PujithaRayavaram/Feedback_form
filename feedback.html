@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Feedback Form</title>
+</head>
+<body>
+    <center>
+        <!-- Updated to use Flask static folder -->
+        <img src="{{ url_for('static', filename='cbit-logo-1.jpg') }}" alt="CBIT Logo">
+        
+        <h2>Feedback Form</h2>
+        <h3>Please fill out this form to help us improve our site.</h3>
+    </center>
+
+    <form method="POST" action="/submit_feedback">
+        <CENTER>
+            <label for="username">User Name: </label>
+            <input type="text" id="username" name="username">
+            <br><br>
+
+            <LABEL FOR="Gender">Gender: </LABEL>
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label><br><br>
+
+            <label for="email">Email id: </label>
+            <input type="email" id="email" name="email">
+            <label for="password">Password: </label>
+            <input type="password" id="password" name="password">
+            <br><br>
+
+            <label for="branch">Choose your Branch: </label>
+            <select id="branch" name="branch">
+                <option value="CSE">CSE</option>
+                <option value="CSE-AI">CSE-AI</option>
+                <option value="CSE-AIML">CSE-AIML</option>
+                <option value="CSE-DS">CSE-DS</option>
+                <option value="CSE-ML">CSE-ML</option>
+                <option value="ECE">ECE</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+                <option value="CIVIL">CIVIL</option>
+            </select>
+
+            <label for="year">Year: </label>
+            <select id="year" name="year">
+               <option value="I">I</option>
+               <option value="II">II</option>
+               <option value="III">III</option>
+               <option value="IV">IV</option>
+            </select>
+
+            <LABEL FOR="semester">Semester: </LABEL>
+            <select id="semester" name="semester">
+               <option value="I">I</option>
+               <option value="II">II</option>
+            </select>
+            <br><br>
+
+            <!-- Subject 1 -->
+            <fieldset>
+                <legend>Subject 1</legend>
+                <input type="text" name="subject1" placeholder="Enter subject name">
+                <label><input type="radio" name="rating1" value="very good"> Very good</label>
+                <label><input type="radio" name="rating1" value="good"> Good</label>
+                <label><input type="radio" name="rating1" value="better"> Better</label>
+                <label><input type="radio" name="rating1" value="poor"> Poor</label>
+                <label><input type="radio" name="rating1" value="very poor"> Very poor</label>
+            </fieldset><br>
+
+            <!-- Subject 2 -->
+            <fieldset>
+                <legend>Subject 2</legend>
+                <input type="text" name="subject2" placeholder="Enter subject name">
+                <label><input type="radio" name="rating2" value="very good"> Very good</label>
+                <label><input type="radio" name="rating2" value="good"> Good</label>
+                <label><input type="radio" name="rating2" value="better"> Better</label>
+                <label><input type="radio" name="rating2" value="poor"> Poor</label>
+                <label><input type="radio" name="rating2" value="very poor"> Very poor</label>
+            </fieldset><br>
+
+            <!-- Subject 3 -->
+            <fieldset>
+                <legend>Subject 3</legend>
+                <input type="text" name="subject3" placeholder="Enter subject name">
+                <label><input type="radio" name="rating3" value="very good"> Very good</label>
+                <label><input type="radio" name="rating3" value="good"> Good</label>
+                <label><input type="radio" name="rating3" value="better"> Better</label>
+                <label><input type="radio" name="rating3" value="poor"> Poor</label>
+                <label><input type="radio" name="rating3" value="very poor"> Very poor</label>
+            </fieldset><br>
+
+            <!-- Subject 4 -->
+            <fieldset>
+                <legend>Subject 4</legend>
+                <input type="text" name="subject4" placeholder="Enter subject name">
+                <label><input type="radio" name="rating4" value="very good"> Very good</label>
+                <label><input type="radio" name="rating4" value="good"> Good</label>
+                <label><input type="radio" name="rating4" value="better"> Better</label>
+                <label><input type="radio" name="rating4" value="poor"> Poor</label>
+                <label><input type="radio" name="rating4" value="very poor"> Very poor</label>
+            </fieldset><br>
+
+            <!-- Subject 5 -->
+            <fieldset>
+                <legend>Subject 5</legend>
+                <input type="text" name="subject5" placeholder="Enter subject name">
+                <label><input type="radio" name="rating5" value="very good"> Very good</label>
+                <label><input type="radio" name="rating5" value="good"> Good</label>
+                <label><input type="radio" name="rating5" value="better"> Better</label>
+                <label><input type="radio" name="rating5" value="poor"> Poor</label>
+                <label><input type="radio" name="rating5" value="very poor"> Very poor</label>
+            </fieldset><br>
+
+            <h3><label for="suggestion">Any Suggestions: </label></h3>
+            <textarea id="suggestion" name="suggestion" rows="5" cols="100"></textarea>
+            <br><br>
+
+            <button type="submit">Submit</button>
+        </CENTER>
+    </form>
+</body>
+</html>
+
+<style>
+    /* General page styling */
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f2f6fa;
+        margin: 0;
+        padding: 0;
+    }
+
+    center {
+        margin-top: 20px;
+    }
+
+    img {
+        margin-bottom: 10px;
+    }
+
+    h2 {
+        color: #003366;
+        margin-bottom: 5px;
+    }
+
+    h3 {
+        color: #333;
+        margin-top: 5px;
+    }
+
+    form {
+        background-color: #ffffff;
+        width: 80%;
+        margin: 20px auto;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    label {
+        font-weight: bold;
+        margin-right: 5px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="password"],
+    select {
+        padding: 5px;
+        margin: 5px;
+        width: 200px;
+    }
+
+    input[type="radio"] {
+        margin-left: 10px;
+    }
+
+    textarea {
+        width: 95%;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+        resize: none;
+    }
+
+    button {
+        background-color: #003366;
+        color: white;
+        padding: 10px 25px;
+        font-size: 16px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background-color: #0055a5;
+    }
+</style>
